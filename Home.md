@@ -22,4 +22,4 @@ Angelo Tangonan, Jo Bull, Lang Cheng, Leonard Min and Ryan Mardiono
 ## Links
 [Repository Link](https://github.com/se310-t6/politicry)
 
-[Chrome Download Page [Need to change]](https://youtu.be/dQw4w9WgXcQ)
+[Chrome Extention Download Page [Need to change]](https://youtu.be/dQw4w9WgXcQ)
