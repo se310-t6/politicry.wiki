@@ -4,6 +4,12 @@
 
 Politicry is a browser extension that allows users to filter out unwanted content e.g political posts from their social media feeds - for sites such as Reddit, Imgur, etc. This will be done through OCR (optical character recognition) to analyse the post and filter it against the user's configured word list.
 
+## How to use
+* Download politicry from [chrome extensions [Need to change]](https://youtu.be/dQw4w9WgXcQ)
+* Allow permission for politicry access your images on websites while you are browsing
+* Turn on the toggle and enjoy the internet with no political content
+* Click the icon on the chrome extension bar for personal filtering image and censoring level
+
 ## Our Team
 ### The Powerpuff Boys
 
