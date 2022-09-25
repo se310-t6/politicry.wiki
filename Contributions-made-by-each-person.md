@@ -3,7 +3,7 @@
 
 Click on each person's name in the table to view their contributions, as determined by GitHub. The list of commits is kept in sync with this table.
 
-<!-- last updated when `Release-1.0` was at `0374215` -->
+<!-- last updated when `Release-1.0` was at `f13efe7` -->
 
 <table>
   <thead>
@@ -34,6 +34,9 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/64">#64</a> add install instructions</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/65">#65</a> disable twitter/imgur toggles</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/67">#67</a> persistent user config</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/70">#70</a> add report button</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/72">#72</a> Add editing functionality to the extension</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/84">#84</a> Merge action and page_action in extension manifest</li>
         </ul>
       </td>
       <td>
@@ -46,11 +49,16 @@ Click on each person's name in the table to view their contributions, as determi
         <ul>
           <!-- Kyle -->
           <li>Create wiki</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/76">#76</a> set up tests + coverage for website & extension</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/78">#78</a> set up code formatting and linting tools</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/80">#80</a> add support for instagram</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/81">#81</a> add support for twitter and refactor shared code</li>
         </ul>
       </td>
       <td>
         <ul>
           <!-- Zihan -->
+          <li><a href="https://github.com/se310-t6/politicry/pull/77">#77</a> Modify:remove 'connect to our backend' placeholder</li>
         </ul>
       </td>
       <td>
