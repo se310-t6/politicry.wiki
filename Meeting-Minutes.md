@@ -16,7 +16,13 @@
 - [x] General progress update
 
 ## Meeting 3 (9pm, Monday 26 September)
-- [ ] agenda TBC
+- [x] we disucssed the upcoming demo and planned who will present which sections
+- [x] decided what issues we should work on next
+- [x] we discussed the new date for Quiz 2 of SE 310
+- [x] we decided what our priorities are for the final week of A2 
 
-## Meeting 4 (9pm, Monday 3 October)
+## Meeting 4 (2pm, Friday 30 October)
+- [ ] final chance to prepare for the presentation
+
+## Meeting 5 (9pm, Monday 3 October)
 - [ ] agenda TBC
