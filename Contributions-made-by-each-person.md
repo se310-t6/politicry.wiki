@@ -3,7 +3,7 @@
 
 Click on each person's name in the table to view their contributions, as determined by GitHub. The list of commits is kept in sync with this table.
 
-<!-- last updated when `Release-1.0` was at `f13efe7` -->
+<!-- last updated when `Release-1.0` was at `a34e9b0` -->
 
 <table>
   <thead>
@@ -43,6 +43,7 @@ Click on each person's name in the table to view their contributions, as determi
         <ul>
           <!-- Kiran -->
           <li><a href="https://github.com/se310-t6/politicry/pull/66">#66</a> update profile image sizes</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/88">#88</a> extension link update</li>
         </ul>
       </td>
       <td>
@@ -53,12 +54,14 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/78">#78</a> set up code formatting and linting tools</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/80">#80</a> add support for instagram</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/81">#81</a> add support for twitter and refactor shared code</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/86">#86</a> read blocked list from chrome storage</li>
         </ul>
       </td>
       <td>
         <ul>
           <!-- Zihan -->
           <li><a href="https://github.com/se310-t6/politicry/pull/77">#77</a> Modify:remove 'connect to our backend' placeholder</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/87">#87</a> Make overflowed tag text ellipsis</li>
         </ul>
       </td>
       <td>
