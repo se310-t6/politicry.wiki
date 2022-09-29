@@ -37,6 +37,7 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/70">#70</a> add report button</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/72">#72</a> Add editing functionality to the extension</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/84">#84</a> Merge action and page_action in extension manifest</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/91">#91</a> Fix deleting blocked words reset to default list</li>
         </ul>
       </td>
       <td>
