@@ -72,8 +72,10 @@ For more in-depth and technical details of the refactor, please see [PR #98](htt
 
 ### Screenshots
 The screenshot below demonstrates what the extension would look like if more platform toggles were added. 
+
 ![image](https://user-images.githubusercontent.com/78716153/193820122-45ed1836-bc82-4e3d-b45b-e52bd23923fe.png)
 
 The screenshot below demonstrates what the extension would look like if the width and height of the popup window was increased. 
+
 ![image](https://user-images.githubusercontent.com/78716153/193820621-535d7651-c90c-45fb-90d1-15b38923d3df.png)
 
