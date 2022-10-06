@@ -16,12 +16,14 @@ When enabled, Politicry will detect and blur out Instagram posts containing unwa
 ### Editable Keywords
 The Edit Blocked/Allowed button will now open an editable text area with the currently saved list of keywords. Each word is separated by a comma. Saving the keywords will update the purple keyword tags. 
 
-![image](https://user-images.githubusercontent.com/78716153/193818783-7c66bf7d-03ab-4756-8570-b5b4eb2685e5.png)
+| Keyword tags | Editable text area |
+| -------------| ------------------ | 
+| ![normal](https://user-images.githubusercontent.com/78716153/194277126-c9e9349d-b174-4efa-9e2b-ad21ba1b1eac.png) | ![edit](https://user-images.githubusercontent.com/78716153/194277195-0a3d9f81-2f11-4d47-a917-13d965859504.png) |
 
 ### Report Button
 There is now a link in the extension footer so users can report any issues (e.g. incorrect detections) they are experiencing. This currently leads to the [issue tracker](https://github.com/se310-t6/politicry/issues).
 
-![image](https://user-images.githubusercontent.com/78716153/193819497-8e95c10e-1228-428f-aa08-5b61c3848182.png)
+![report](https://user-images.githubusercontent.com/78716153/194277046-6bd2b5c7-a697-4403-8b9a-8668bd8cc841.png)
 
 ## Bug Fixes
 * Fixed a bug where the previously configured toggle states did not save when the extension was reopened. 
