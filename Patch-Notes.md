@@ -38,7 +38,11 @@ There is now a link in the extension footer so users can report any issues (e.g.
 **Authors:** Destiny Li, Kiran Chung, Kyle Hensel, Zihan Zhong
 
 ## New Features
-N/A
+### politicry.com/report
+Instead of opening the repository issue tracker, the “Report an issue” button (located in the extension footer) now opens up [politicry.com/report](http://politicry.com/report). Input fields are automatically filled in with the current extension settings and other device-specific information. Submitting the form will send an email to [support@politicry.com](mailto:support@politicry.com) and our support team will review the issue(s) raised.
+
+![form](https://user-images.githubusercontent.com/78716153/194278039-5ea254b4-7a0e-482a-84c4-aaf5b46e3520.png)
+
 
 ## Bug Fixes
 N/A
