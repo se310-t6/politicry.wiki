@@ -3,7 +3,7 @@
 
 Click on each person's name in the table to view their contributions, as determined by GitHub. The list of commits is kept in sync with this table.
 
-<!-- last updated when `Release-1.0` was at `a34e9b0` -->
+<!-- last updated when `Release-1.0` was at `322c2fa + 2` -->
 
 <table>
   <thead>
@@ -38,6 +38,8 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/72">#72</a> Add editing functionality to the extension</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/84">#84</a> Merge action and page_action in extension manifest</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/91">#91</a> Fix deleting blocked words reset to default list</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/98">#98</a> Refactor popup css positioning</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/102">#102</a> Add tooltips</li>
         </ul>
       </td>
       <td>
@@ -45,6 +47,7 @@ Click on each person's name in the table to view their contributions, as determi
           <!-- Kiran -->
           <li><a href="https://github.com/se310-t6/politicry/pull/66">#66</a> update profile image sizes</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/88">#88</a> extension link update</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/93">#93</a> fixed link for logo in extension</li>
         </ul>
       </td>
       <td>
@@ -56,6 +59,11 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/80">#80</a> add support for instagram</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/81">#81</a> add support for twitter and refactor shared code</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/86">#86</a> read blocked list from chrome storage</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/94">#94</a> fix sonarcloud setup</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/95">#95</a> tweak the sonarcloud setup</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/100">#100</a> create a system for reporting errors</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/105">#105</a> add healthcheck CI script</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/108">#108</a> create a help page</li>
         </ul>
       </td>
       <td>
@@ -63,6 +71,7 @@ Click on each person's name in the table to view their contributions, as determi
           <!-- Zihan -->
           <li><a href="https://github.com/se310-t6/politicry/pull/77">#77</a> Modify:remove 'connect to our backend' placeholder</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/87">#87</a> Make overflowed tag text ellipsis</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/107">#107</a> add support for facebook</li>
         </ul>
       </td>
       <td>
