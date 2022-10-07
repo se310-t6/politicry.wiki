@@ -40,6 +40,7 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/91">#91</a> Fix deleting blocked words reset to default list</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/98">#98</a> Refactor popup css positioning</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/102">#102</a> Add tooltips</li>
+          <li>Write patch notes</li>
         </ul>
       </td>
       <td>
