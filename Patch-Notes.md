@@ -56,11 +56,8 @@ N/A
 TODO: explain the refactor (will add this after the test)
 
 ### Screenshots
-The screenshot below demonstrates what the extension would look like if more platform toggles were added. 
-
-![image](https://user-images.githubusercontent.com/78716153/193820122-45ed1836-bc82-4e3d-b45b-e52bd23923fe.png)
-
-The screenshot below demonstrates what the extension would look like if the width and height of the popup window was increased. 
-
-![image](https://user-images.githubusercontent.com/78716153/193820621-535d7651-c90c-45fb-90d1-15b38923d3df.png)
+The screenshot below demonstrates what the extension would look like if more platform toggles were added and if the extension size was increased.
+| Add platforms | Increase size |
+| -------------| ------------------ | 
+| ![image](https://user-images.githubusercontent.com/78716153/194738152-d193c057-d5a8-46c9-92a1-00f263e55ec4.png) | ![image](https://user-images.githubusercontent.com/78716153/194738155-97e1ddfe-fb80-451d-a913-ec6c01f69efe.png) | 
 
