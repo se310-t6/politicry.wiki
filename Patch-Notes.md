@@ -59,5 +59,5 @@ TODO: explain the refactor (will add this after the test)
 The screenshot below demonstrates what the extension would look like if more platform toggles were added and if the extension size was increased.
 | Add platforms | Increase size |
 | -------------| ------------------ | 
-| ![image](https://user-images.githubusercontent.com/78716153/194738152-d193c057-d5a8-46c9-92a1-00f263e55ec4.png) | ![image](https://user-images.githubusercontent.com/78716153/194738155-97e1ddfe-fb80-451d-a913-ec6c01f69efe.png) | 
+| ![image](https://user-images.githubusercontent.com/78716153/194738250-5579ff68-c215-4aaf-8103-e5c1196a83b1.png) | ![image](https://user-images.githubusercontent.com/78716153/194738254-a4744a10-febc-4c87-8f16-e25caaf62de8.png) | 
 
