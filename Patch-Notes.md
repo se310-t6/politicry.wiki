@@ -43,6 +43,10 @@ Instead of opening the repository issue tracker, the “Report an issue” butto
 
 ![form](https://user-images.githubusercontent.com/78716153/194278039-5ea254b4-7a0e-482a-84c4-aaf5b46e3520.png)
 
+### politicry.com/help
+The added help page contains instructions on how to set up and use the extension. The `Help & Documentation` button in the extension footer now links to this page. This will help users more quickly learn how to use the extension.
+
+![image](https://user-images.githubusercontent.com/78716153/194737749-785edbda-282c-4ce8-91aa-531159e0d7f8.png)
 
 ## Bug Fixes
 N/A
