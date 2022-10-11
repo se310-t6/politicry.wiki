@@ -1,17 +1,52 @@
+# Release 2.0 (11:59pm, Tuesday 18 October)
+**Authors:** Destiny Li, Kiran Chung, Kyle Hensel, Zihan Zhong
+
+## New Features
+### Support for Facebook
+When enabled, Politicry will now detect and blur out Facebook posts containing unwanted words. 
+
+![image](https://user-images.githubusercontent.com/78716153/195057840-ed6d9d5e-c209-49b0-aa57-c5976b534d66.png)
+
+### politicry.com/report
+Instead of opening the repository issue tracker, the "Report an issue" button (located in the extension footer) now opens up [politicry.com/report](http://politicry.com/report). Input fields are automatically filled in with the current extension settings and other device-specific information. Submitting the form will send an email to [support@politicry.com](mailto:support@politicry.com) and our support team will review the issue(s) raised.
+
+![form](https://user-images.githubusercontent.com/78716153/194278039-5ea254b4-7a0e-482a-84c4-aaf5b46e3520.png)
+
+### politicry.com/help
+The added help page contains instructions on how to set up and use the extension. The `Help & Documentation` button in the extension footer now links to this page. This will help users more quickly learn how to use the extension.
+
+![image](https://user-images.githubusercontent.com/78716153/194737749-785edbda-282c-4ce8-91aa-531159e0d7f8.png)
+
+## Bug Fixes
+N/A
+
+## UI Updates
+- The blocked keywords tab is now selected by default. 
+- Added tooltips to each platform icon and the global toggle. 
+
+## Layout Refactor
+TODO
+
+### Screenshots
+The screenshot below demonstrates what the extension would look like if more platform toggles were added and if the extension size was increased.
+| Add platforms | Increase size |
+| -------------| ------------------ | 
+| ![image](https://user-images.githubusercontent.com/78716153/194738250-5579ff68-c215-4aaf-8103-e5c1196a83b1.png) | ![image](https://user-images.githubusercontent.com/78716153/194738254-a4744a10-febc-4c87-8f16-e25caaf62de8.png) | 
+
 # [Release 1.0](https://github.com/se310-t6/politicry/releases/tag/v1.0.0) (3pm, Friday 30 September)
 **Authors:** Destiny Li, Kiran Chung, Kyle Hensel, Zihan Zhong
 
 ## New Features
 
 ### Support for Twitter
-When enabled, Politicry will detect and blur out Twitter posts containing unwanted words. 
+When enabled, Politicry will now detect and blur out Twitter posts containing unwanted words. 
 
 ![image](https://user-images.githubusercontent.com/78716153/193818617-76131ac3-f43c-41ef-96a7-d4ac7e28c5ba.png)
 
 ### Support for Instagram
-When enabled, Politicry will detect and blur out Instagram posts containing unwanted words (in the post text or image caption). 
+When enabled, Politicry will now detect and blur out Instagram posts containing unwanted words (in the post text or image caption). 
 
-![image](https://user-images.githubusercontent.com/78716153/193818722-21a2f12d-c150-4726-9a7c-7efc3df89180.png)
+![image](https://user-images.githubusercontent.com/78716153/195061044-8b5848fe-147f-4387-a824-7e55910f9a81.png)
 
 ### Editable Keywords
 The Edit Blocked/Allowed button will now open an editable text area with the currently saved list of keywords. Each word is separated by a comma. Saving the keywords will update the purple keyword tags. 
@@ -25,39 +60,13 @@ There is now a link in the extension footer so users can report any issues (e.g.
 
 ![report](https://user-images.githubusercontent.com/78716153/194277046-6bd2b5c7-a697-4403-8b9a-8668bd8cc841.png)
 
+## UI Updates
+- Long keywords will truncate and end with an ellipsis. 
+- Removed the "Connect to our backend" section. This was an unreleased and unimplemented feature that was not yet intended for release. 
+
 ## Bug Fixes
 * Fixed a bug where the previously configured toggle states did not save when the extension was reopened. 
 * Fixed a bug where the detection was always enabled, regardless of the configured toggle state. 
 * Fixed a bug where post detection did not consider the user’s chosen blocked keywords. 
 * Fixed a bug where the linked elements in the extension did not redirect when clicked. 
-* Fixed a bug where long keywords would overflow instead of truncate/ellipsize. 
 * Fixed a bug where a warning would show when adding the extension to Chrome. 
-* Fixed a bug where an unreleased/unimplemented section would show at the bottom of the extension. 
-
-# Release 2.0 (11:59pm, Tuesday 18 October)
-**Authors:** Destiny Li, Kiran Chung, Kyle Hensel, Zihan Zhong
-
-## New Features
-### politicry.com/report
-Instead of opening the repository issue tracker, the “Report an issue” button (located in the extension footer) now opens up [politicry.com/report](http://politicry.com/report). Input fields are automatically filled in with the current extension settings and other device-specific information. Submitting the form will send an email to [support@politicry.com](mailto:support@politicry.com) and our support team will review the issue(s) raised.
-
-![form](https://user-images.githubusercontent.com/78716153/194278039-5ea254b4-7a0e-482a-84c4-aaf5b46e3520.png)
-
-### politicry.com/help
-The added help page contains instructions on how to set up and use the extension. The `Help & Documentation` button in the extension footer now links to this page. This will help users more quickly learn how to use the extension.
-
-![image](https://user-images.githubusercontent.com/78716153/194737749-785edbda-282c-4ce8-91aa-531159e0d7f8.png)
-
-## Bug Fixes
-N/A
-
-## Layout Refactor
-
-TODO: explain the refactor (will add this after the test)
-
-### Screenshots
-The screenshot below demonstrates what the extension would look like if more platform toggles were added and if the extension size was increased.
-| Add platforms | Increase size |
-| -------------| ------------------ | 
-| ![image](https://user-images.githubusercontent.com/78716153/194738250-5579ff68-c215-4aaf-8103-e5c1196a83b1.png) | ![image](https://user-images.githubusercontent.com/78716153/194738254-a4744a10-febc-4c87-8f16-e25caaf62de8.png) | 
-
