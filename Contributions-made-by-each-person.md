@@ -3,7 +3,7 @@
 
 Click on each person's name in the table to view their contributions, as determined by GitHub. The list of commits is kept in sync with this table.
 
-<!-- last updated when `Release-1.0` was at `322c2fa + 2` -->
+<!-- last updated when `Release-1.0` was at `f1ace74 + 2` -->
 
 <table>
   <thead>
@@ -41,6 +41,8 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/98">#98</a> Refactor popup css positioning</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/102">#102</a> Add tooltips</li>
           <li>Write patch notes</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/109">#109</a> Make blocked tab enabled by default</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/111">#111</a> Use allowed words in detection logic</li>
         </ul>
       </td>
       <td>
