@@ -25,7 +25,32 @@ The added help page contains instructions on how to set up and use the extension
 - Added tooltips to each platform icon and the global toggle. 
 
 ## Layout Refactor
-TODO
+### Why a refactor was needed
+Previously, many elements in the extension UI used absolute positioning (and fixed sizing). This meant additions to the UI in the future would be difficult and more manual. I imagine one would need to use a "trial-and-error" approach on the pixel positioning of the new element. This may not have been a problem in the past as the design has remained relatively constant. There also has been no need to support different screen sizes because the extension pop-up dimensions are fixed. Previous developers may have chosen absolute positioning (and fixed sizing) as a technical shortcut to create something presentable before the deadline. 
+
+### Changes made
+To repay the technical debt caused by absolute positioning (and fixed sizing), a number of  CSS properties were added, removed or modified to convey the intended positioning, sizing and spacing. Below is an overview of the changes. 
+
+* Removed all instances of absolute positioning and replaced this with the flexible equivalent. 
+* Removed all instances of fixed sizing where the size should depend on its parent container and surrounding elements and replaced this with the flexible equivalent.
+* Added margins/padding/gaps where appropriate to preserve the spacing. 
+
+For more in-depth and technical details of the refactor, please see [PR #98](https://github.com/se310-t6/politicry/pull/98).
+
+### Improvements to the code quality
+#### Modifiability
+
+* New elements can be nested under the appropriate parent HTML tag. The parent container will expand to accommodate the new element. There will be no need to specify the width, height, and x or y coordinates of the element. This will also save time as developers will not need to verify the width, height or coordinate values through trial-and-error. 
+* Adjustments to spacing or sizing will only need to be made in one place (and one line of code). Affected elements will automatically reposition and resize to preserve the intended layout. 
+
+#### Understandability
+
+* It will be easier to predict where elements should appear just by looking at the popup layout file and without building the extension. 
+* The source code reduced in size by ~50 LOC during the refactoring as the position and size for some elements derived from their surrounding elements. A smaller layout file is generally easier to read and understand than a longer one. 
+
+#### Correctness
+
+* Manual and absolute assignments to positioning or sizing are prone to human error. Any incorrect positioning or sizing (e.g. off-by-one pixel) present in the original extension UI should have been fixed during the refactoring; elements are now dynamically rendered to suit the intended positioning and sizing. 
 
 ### Screenshots
 The screenshot below demonstrates what the extension would look like if more platform toggles were added and if the extension size was increased.
