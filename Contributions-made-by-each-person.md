@@ -3,7 +3,7 @@
 
 Click on each person's name in the table to view their contributions, as determined by GitHub. The list of commits is kept in sync with this table.
 
-<!-- last updated when `Release-1.0` was at `f1ace74 + 2` -->
+<!-- last updated when `Release-1.0` was at `5132ed3 + 1` -->
 
 <table>
   <thead>
@@ -43,6 +43,7 @@ Click on each person's name in the table to view their contributions, as determi
           <li>Write patch notes</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/109">#109</a> Make blocked tab enabled by default</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/111">#111</a> Use allowed words in detection logic</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/111">#114</a> Update README.md with release installation instructions</li>
         </ul>
       </td>
       <td>
@@ -51,6 +52,7 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/66">#66</a> update profile image sizes</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/88">#88</a> extension link update</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/93">#93</a> fixed link for logo in extension</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/112">#112</a> Updated Twitter blur functionality</li>
         </ul>
       </td>
       <td>
