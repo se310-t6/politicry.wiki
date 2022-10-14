@@ -32,10 +32,11 @@
 - [x] decided which tasks to approach next
 
 ## Meeting 10 (9pm, Monday 10 October)
-- [ ] agenda TBC - plan presentation?
+- [x] general check-in. not much to discuss. 
 
 ## Meeting 11 (9pm, Monday 17 October)
 - [ ] agenda TBC
+- [ ] plan presentation
 
 ## Meeting 12 (2pm, Friday 21 October ?? TBC)
 - [ ] final chance to prepare for the presentation
