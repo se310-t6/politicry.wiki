@@ -19,10 +19,12 @@ The added help page contains instructions on how to set up and use the extension
 
 ## Bug Fixes
 - Fixed a bug where Twitter images and videos did not blur (only the text would blur).
+- Fixed a bug where the Twitter logo appeared stretched. 
 
 ## UI Updates
 - The blocked keywords tab is now selected by default. 
 - Added tooltips to each platform icon and the global toggle. 
+- Added hover states and/or animations to all buttons. 
 
 ## Layout Refactor
 ### Why a refactor was needed
