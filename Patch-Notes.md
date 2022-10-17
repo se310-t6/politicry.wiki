@@ -17,6 +17,9 @@ The added help page contains instructions on how to set up and use the extension
 
 ![image](https://user-images.githubusercontent.com/78716153/194737749-785edbda-282c-4ce8-91aa-531159e0d7f8.png)
 
+### Allowed words
+The allowed words now serve a purpose. A post containing both an allowed and blocked word will not be blurred. 
+
 ## Bug Fixes
 - Fixed a bug where Twitter images and videos did not blur (only the text would blur).
 - Fixed a bug where the Twitter logo appeared stretched. 
