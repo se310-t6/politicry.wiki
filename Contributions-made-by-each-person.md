@@ -3,7 +3,7 @@
 
 Click on each person's name in the table to view their contributions, as determined by GitHub. The list of commits is kept in sync with this table.
 
-<!-- last updated when `Release-1.0` was at `5132ed3 + 1` -->
+<!-- last updated when `Release-2.0` was at `cede22` -->
 
 <table>
   <thead>
@@ -53,6 +53,7 @@ Click on each person's name in the table to view their contributions, as determi
           <li><a href="https://github.com/se310-t6/politicry/pull/88">#88</a> extension link update</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/93">#93</a> fixed link for logo in extension</li>
           <li><a href="https://github.com/se310-t6/politicry/pull/112">#112</a> Updated Twitter blur functionality</li>
+          <li><a href="https://github.com/se310-t6/politicry/pull/118">#118</a> UI button update</li>
         </ul>
       </td>
       <td>
