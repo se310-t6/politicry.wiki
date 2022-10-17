@@ -1,4 +1,4 @@
-# Release 2.0 (11:59pm, Tuesday 18 October)
+# [Release 2.0](https://github.com/se310-t6/politicry/releases/tag/v2.0.0) (11:59pm, Tuesday 18 October)
 **Authors:** Destiny Li, Kiran Chung, Kyle Hensel, Zihan Zhong
 
 ## New Features
