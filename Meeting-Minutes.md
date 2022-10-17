@@ -35,9 +35,12 @@
 - [x] general check-in. not much to discuss. 
 
 ## Meeting 11 (9pm, Monday 17 October)
-- [ ] agenda TBC
-- [ ] plan presentation
+This regular weekly meeting was cancelled because of tests for other courses today, and there is very little to discuss since we have finished A3. 
 
-## Meeting 12 (2pm, Friday 21 October ?? TBC)
+We know what parts of the presentation we are each doing.
+
+## Meeting 12 (2pm, Friday 21 October)
 - [ ] final chance to prepare for the presentation
+- [ ] we will practice the presentation
 - [ ] final meeting
+- _Note: this meeting is after the A3 deadline, so the meeting minutes won't be updated to reflect what happened_
